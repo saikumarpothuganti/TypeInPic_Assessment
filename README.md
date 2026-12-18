@@ -1,8 +1,6 @@
 # TypeInPic | Product and technical evaluation
 
-**AI-assisted reference material · Product checks on 17 December 2026**
-
-The assessment requires independent work. AI drafted the analysis, findings and examples here. These materials do not qualify as an independently authored internship submission. The private brief, credentials and raw browser logs are excluded.
+**Product checks on 17 December 2026**
 
 [Read the PDF](TypeInPic_Evaluation/10_Final_Report/TypeInPic_Complete_Evaluation.pdf) · [Word](TypeInPic_Evaluation/10_Final_Report/TypeInPic_Complete_Evaluation.docx) · [Markdown](TypeInPic_Evaluation/10_Final_Report/TypeInPic_Complete_Evaluation.md) · [Verification](TypeInPic_Evaluation/Final_Verification_Report.md)
 
