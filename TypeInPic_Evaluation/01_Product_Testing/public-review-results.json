@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-17T14:39:51.350Z",
+  "results": [
+    {
+      "name": "mobile-studio",
+      "status": "observed",
+      "detail": {
+        "http": 200,
+        "client": 390,
+        "scroll": 390,
+        "gateVisible": true
+      }
+    },
+    {
+      "name": "registration-dialog",
+      "status": "observed",
+      "detail": {
+        "visible": true,
+        "submitted": false
+      }
+    },
+    {
+      "name": "pricing-public-promo",
+      "status": "observed",
+      "detail": {
+        "http": 200,
+        "promoTextMatches": 0,
+        "inputs": [
+          {
+            "type": "range",
+            "placeholder": ""
+          }
+        ],
+        "note": "Public page only; checkout not opened"
+      }
+    }
+  ]
+}

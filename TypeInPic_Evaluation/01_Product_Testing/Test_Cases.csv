@@ -1,0 +1,38 @@
+﻿ID,Area,Result,Evidence,Elapsed ms
+PW-01,layout-1280,PASS,"{'http': 200, 'clientWidth': 1280, 'scrollWidth': 1280, 'domContentLoadedMs': 740.8000000007451, 'loadMs': 1030.5}",1329
+PW-02,layout-768,PASS,"{'http': 200, 'clientWidth': 768, 'scrollWidth': 768, 'domContentLoadedMs': 124.5, 'loadMs': 220.5}",386
+PW-03,layout-390,PASS,"{'http': 200, 'clientWidth': 390, 'scrollWidth': 390, 'domContentLoadedMs': 212.10000000149012, 'loadMs': 317.80000000074506}",428
+PW-04,mobile-menu,PASS,Open Studio visible,153
+PW-05,studio-navigation,PASS,https://typeinpic.com/studio,133
+PW-06,signed-out-gate,PASS,Upload gate visible,197
+PW-07,signin-required-fields,PASS,{'invalid': 2},90
+PW-08,signup-form,PASS,Registration form visible; not submitted,58
+PW-09,dark-studio,PASS,Theme toggled and restored,157
+PW-10,pricing-quantity,PASS,Quantity updated; checkout not opened,119
+PW-11,route-blog,PASS,"{'status': 200, 'title': 'Blog — Edit Text in Images, Screenshots & PDFs | TypeInPic'}",197
+PW-12,route-guide,PASS,"{'status': 200, 'title': 'How to Edit Text in Images Keeping the Same Font | TypeInPic'}",435
+PW-13,route-compare,PASS,"{'status': 200, 'title': 'Compare Image Text Editors (2026) | TypeInPic'}",149
+PW-14,route-privacy,PASS,"{'status': 200, 'title': 'Privacy Policy | TypeInPic'}",146
+PW-15,route-terms,PASS,"{'status': 200, 'title': 'Terms of Service | TypeInPic'}",133
+PW-16,route-refunds,PASS,"{'status': 200, 'title': 'Cancellation & Refund Policy | TypeInPic'}",144
+NT-17,Google OAuth,NOT TESTED,Requires authorized account or excluded transaction,
+NT-18,Registration submission,NOT TESTED,Requires authorized account or excluded transaction,
+NT-19,Credential login submission,NOT TESTED,Requires authorized account or excluded transaction,
+NT-20,Long-term session expiry,NOT TESTED,Requires authorized account or excluded transaction,
+NT-21,Account settings,NOT TESTED,Requires authorized account or excluded transaction,
+NT-22,Invalid file validation,NOT TESTED,Requires authorized account or excluded transaction,
+NT-23,"JPEG, WEBP and PDF processing",NOT TESTED,Requires authorized account or excluded transaction,
+NT-24,Non-Latin OCR,NOT TESTED,Requires authorized account or excluded transaction,
+NT-25,Decorative font matching,NOT TESTED,Requires authorized account or excluded transaction,
+NT-26,Pixel-level restoration,NOT TESTED,Requires authorized account or excluded transaction,
+NT-27,Export pixel consistency,NOT TESTED,Requires authorized account or excluded transaction,
+NT-28,Failed operation refund,NOT TESTED,Requires authorized account or excluded transaction,
+NT-29,Promo code,NOT TESTED,Requires authorized account or excluded transaction,
+NT-30,Payment completion,NOT TESTED,Requires authorized account or excluded transaction,
+AUTH-31,Clean PNG OCR,PASS,All three source strings detected,
+AUTH-32,Rotated PNG OCR,PARTIAL,Four regions for two lines; visible characters present,
+AUTH-33,Text replacement,PARTIAL,70% OFF displayed; BISTRO overlaps adjacent NO,
+AUTH-34,Credit balance,PASS,2 to 1 to 0 after two uploads,
+AUTH-35,Export download,INCONCLUSIVE,First download event timed out; no file verified,
+AUTH-36,Sign out and reload,PASS,Studio returned to sign-in gate,
+AUTH-37,Purchase entry point,PASS,Buy 5 generations opened account dialog; checkout not reached,

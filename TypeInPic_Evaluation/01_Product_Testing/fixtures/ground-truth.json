@@ -1,0 +1,15 @@
+{
+  "font": "Bitstream Vera Sans Bold",
+  "clean-poster.png": [
+    "SUMMER SALE",
+    "50% OFF",
+    "STORE 12"
+  ],
+  "rotated-cafe.png": {
+    "text": [
+      "CAFÉ NO. 12",
+      "OPEN 09:00"
+    ],
+    "rotationDegrees": 12
+  }
+}

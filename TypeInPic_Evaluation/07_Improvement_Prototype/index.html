@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TypeInPic Credit Estimate Prototype</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header><p class="eyebrow">TypeInPic · Local prototype</p><h1>Estimate upload credits</h1>
+    <p>Check the estimated cost and balance before uploading a file.</p></header>
+    <form id="estimate" novalidate>
+      <label for="kind">File type</label>
+      <select id="kind"><option value="image">Single image</option><option value="pdf">PDF document</option></select>
+      <div id="pages-field" hidden><label for="pages">Pages to analyze</label>
+      <input id="pages" type="number" min="1" max="40" step="1" value="1" aria-describedby="pages-hint error">
+      <p id="pages-hint" class="hint">Enter 1 to 40 pages.</p></div>
+      <label for="balance">Available credits</label>
+      <input id="balance" type="number" min="0" step="1" value="2" aria-describedby="balance-hint error">
+      <p id="balance-hint" class="hint">Enter your current balance. This prototype does not access your account.</p>
+      <button type="submit" disabled>Loading calculator…</button>
+      <noscript>Enable JavaScript to calculate an estimate.</noscript>
+      <button type="button" id="fit" class="secondary" hidden>Estimate affordable pages</button>
+      <button id="reset-inputs" type="button" class="secondary">Reset inputs</button>
+      <p id="error" role="alert"></p>
+    </form>
+    <section id="result" aria-labelledby="result-title" hidden>
+      <h2 id="result-title">Estimate summary</h2>
+      <p id="result-summary"></p><p id="result-detail" class="hint"></p>
+    </section>
+    <p id="status" class="sr-only" role="status" aria-live="polite"></p>
+    <footer>Estimate based on the public FAQ: one credit per image or analyzed PDF page. Re-editing and re-downloads are described as free. Actual charges require server confirmation.</footer>
+  </main>
+  <script type="module" src="app.mjs"></script>
+</body>
+</html>
