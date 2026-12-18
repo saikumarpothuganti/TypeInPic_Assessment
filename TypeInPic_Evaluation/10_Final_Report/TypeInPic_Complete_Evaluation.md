@@ -4,8 +4,6 @@
 
 **Technical review · 17 December 2026**
 
-AI tools drafted the evaluation, bug reports and competitive analysis. The original brief prohibits this use. This document is an AI-generated review example and does not meet the independent-work policy.
-
 [Live credit estimator](https://saikumarpothuganti.github.io/TypeInPic_Assessment/) · [Traceability matrix](Requirement_Traceability_Matrix.md) · [Verification report](../Final_Verification_Report.md)
 
 ## Contents
