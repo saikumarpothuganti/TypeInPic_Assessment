@@ -59,3 +59,5 @@ The independent-work policy remains unmet. Personal answers, unverified feature 
 ## Public edition · 18 December 2026
 
 Public evidence omits raw traces and the private brief. Black strips cover signed-in headers. The two embedded images show the editor and preview. Neither is a downloaded export. See the [repository guide](../README.md) for source and tests.
+
+The [live estimator](https://saikumarpothuganti.github.io/TypeInPic_Assessment/) and its three CSS and JavaScript assets returned HTTP 200. Edge verified shortfall handling, keyboard input, focus, reset and responsive layouts on the deployed site.

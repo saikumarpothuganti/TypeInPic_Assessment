@@ -147,7 +147,7 @@ doc.add_paragraph('TypeInPic Product and Technical Evaluation','Title')
 doc.add_paragraph('February 2027 Internship Assessment','Subtitle')
 doc.add_paragraph('Product investigation | 17 December 2026')
 doc.add_paragraph('AI tools drafted this evaluation, including answers, bug reports and competitive analysis. The original brief prohibits this use. This draft does not satisfy the independent-work policy.')
-add_rich('assessment brief (held privately) · [Traceability matrix](Requirement_Traceability_Matrix.md) · [Verification report](../Final_Verification_Report.md)')
+add_rich('[Live credit estimator](https://saikumarpothuganti.github.io/TypeInPic_Assessment/) · [Traceability matrix](Requirement_Traceability_Matrix.md) · [Verification report](../Final_Verification_Report.md)')
 doc.add_page_break()
 footer_p=sec.footer.paragraphs[0]
 footer_p.alignment=2

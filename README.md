@@ -21,7 +21,7 @@ The review follows a customer from upload to text replacement and export. All th
 | 5 · First month | [Week one, day 15 and day 30](TypeInPic_Evaluation/08_30_Day_Plan/Plan.md) |
 | 6 · Engineering decisions | [Five scenarios](TypeInPic_Evaluation/09_Decision_Making/Decisions.md) |
 
-## Run the credit estimator
+## [Try the live credit estimator](https://saikumarpothuganti.github.io/TypeInPic_Assessment/)
 
 Estimate an image or PDF charge, check the remaining balance and reduce the page count to what fits. The calculator runs locally without uploads or payments.
 
@@ -30,7 +30,7 @@ cd TypeInPic_Evaluation/07_Improvement_Prototype
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open the loopback address printed by Python on port 8000. In a second terminal in the same folder run `node --test estimate.test.mjs`. For the browser suite install Playwright and Microsoft Edge, then run `node ui.test.cjs`. All 13 unit tests and the Edge suite passed locally at 320, 390, 768 and 1280 CSS pixels. Customer impact remains unmeasured.
+Open the loopback address printed by Python on port 8000. In a second terminal in the same folder run `node --test estimate.test.mjs`. For the browser suite install Playwright and Microsoft Edge, then run `node ui.test.cjs`. All 13 unit tests passed locally. The Edge suite passed locally and on GitHub Pages at 320, 390, 768 and 1280 CSS pixels. Customer impact remains unmeasured.
 
 ## Review boundaries
 
