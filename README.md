@@ -6,7 +6,7 @@
 
 ## What the review found
 
-The review follows a customer from upload to text replacement and export. All three clean poster strings appeared correctly. On rotated signage, replacing CAFÉ with BISTRO crowded NO. Pricing and Studio used different terms for credits. Two uploads each cost one displayed credit. The export dialogs opened, but downloaded file quality remains unverified.
+The review follows a customer from upload to text replacement and export. All three clean poster strings appeared correctly. On rotated signage, replacing CAFE with BISTRO crowded NO. Pricing and Studio used different terms for credits. Two uploads each cost one displayed credit. The export dialogs opened, but downloaded file quality remains unverified.
 
 ## Explore the six tasks
 
